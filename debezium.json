@@ -1,0 +1,21 @@
+{
+  "name": "pg-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+
+    "database.hostname": "host.docker.internal",
+    "database.port": "5432",
+    "database.user": "postgres",
+    "database.password": "postgres",
+    "database.dbname": "Demo_DB",
+
+    "topic.prefix": "dbserver1",
+
+    "table.include.list": "public.person",
+
+    "snapshot.mode": "initial",
+    "plugin.name": "pgoutput",
+
+    "publication.autocreate.mode": "filtered"
+  }
+}
